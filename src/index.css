@@ -1,0 +1,51 @@
+@import 'vazirmatn/Vazirmatn-Variable-font-face.css';
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Vazirmatn', 'Inter', system-ui, sans-serif;
+
+  --color-bg: #fafafa;
+  --color-surface: #ffffff;
+  --color-ink: #111111;
+  --color-ink-2: #5f6368;
+  --color-accent: #6c5cff;
+  --color-accent-2: #8e7bff;
+  --color-accent-3: #a695ff;
+  --color-dark: #0f1117;
+  --color-line: rgb(0 0 0 / 0.08);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-bg font-sans text-ink antialiased;
+}
+
+::selection {
+  background: var(--color-accent-3);
+  color: var(--color-dark);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* گرادیان متنی برای واژه‌های برجسته */
+.text-gradient {
+  background: linear-gradient(120deg, #6c5cff 0%, #8e7bff 50%, #a695ff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* هاله‌های نرم پس‌زمینه */
+.glow {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(120px);
+  pointer-events: none;
+}
