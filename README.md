@@ -1,4 +1,25 @@
-# React + TypeScript + Vite
+# Product Traceability Demo
+
+Landing page demo for a product traceability system, built with React + TypeScript + Vite.
+
+Live: https://mfarzan80.github.io/product-traceability-demo/
+
+Push to `main` builds the site and deploys it to GitHub Pages automatically via [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml).
+
+## Development
+
+```bash
+npm install
+npm run dev
+```
+
+## Build
+
+```bash
+npm run build
+```
+
+---
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
